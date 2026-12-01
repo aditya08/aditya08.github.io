@@ -5,7 +5,7 @@ description: "Preprints and articles"
 
 - [A. Devarakonda, I. Simó Muñoz, and G. Guidi, Mixed-Precision Communication-Avoiding SGD for Generalized Linear Models on GPUs, ACM Transactions on Mathematical Software, to appear, 2027](mixedprec/)
 - [M. T. Hussain, G. Ballard, A. Devarakonda, S. Eswar, N. Pesricha and V. Rao, High-Performance Star-M SVD for Big Data Compression, arXiv:2605.16058](starm/)
-- [J. Bellavita, M. Rubino, N. Iyer, A. Chang, A. Devarakonda, F. Vella and G. Guidi, Communication-Avoiding Linear Algebraic Kernel K-Means on GPUs, Proceedings of the 40th IEEE International Parallel and Distributed Processing Symposium (IPDPS'26), 2026.](vivaldi/)
+- [J. Bellavita, M. Rubino, N. Iyer, A. Chang, A. Devarakonda, F. Vella and G. Guidi, Communication-Avoiding Linear Algebraic Kernel K-Means on GPUs, Proceedings of the 40th IEEE International Parallel and Distributed Processing Symposium (IPDPS'26), pp. 223-237, 2026.](vivaldi/)
 - [Y. Wang, Z. Shao, T. Jiang, and A. Devarakonda, Enhanced Cyclic Coordinate Descent Methods for Elastic Net Penalized Linear Models, Advances in Neural Information Processing Systems 38 (NeurIPS'25), 2025.](eccd/)
 - [S. Akkas, A. Devarakonda, and A. Azad, DistShap: Scalable GNN Explanations with Distributed Shapley Values, Proceedings of the VLDB Endowment (VLDB'26), 19, no. 8, pp. 1731-1739, 2026.](distshap/)
 - [J. Pinheiro, A. Devarakonda, and G. Ballard, Parallel Rank-Adaptive Higher Order Orthogonal Iteration, Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'25), pp. 1800-1815. 2025.](hooi/)
