@@ -12,7 +12,7 @@ cover:
     relative: true
 editPost:
     URL: "https://arxiv.org/abs/2605.16058"
-    Text: "Preprint, arXiv:2605.16058"
+    Text: "55th International Conference on Parallel Processing (ICPP'26)"
 
 ---
 
@@ -36,16 +36,16 @@ In the era of big data, effectively compressing large datasets while performing 
 
 ##### Citation
 
-Md Taufique Hussain, Grey Ballard, Aditya Devarakonda, Srinivas Eswar, Naman Pesricha and Vishwas Rao, "High-Performance Star-M SVD for Big Data Compression", *arXiv:2605.16058*, 2026. https://arxiv.org/abs/2605.16058
+Md Taufique Hussain, Grey Ballard, Aditya Devarakonda, Srinivas Eswar, Naman Pesricha and Vishwas Rao, "High-Performance Star-M SVD for Big Data Compression", *Proceedings of the 55th International Conference on Parallel Processing (ICPP'26)*, pp. 282-292, 2026.
 
 ```latex
-@misc{hussain2026highperformance,
+@inproceedings{hussain2026highperformance,
       title={High-Performance Star-M SVD for Big Data Compression},
       author={Md Taufique Hussain and Grey Ballard and Aditya Devarakonda and Srinivas Eswar and Naman Pesricha and Vishwas Rao},
+      booktitle={Proceedings of the 55th International Conference on Parallel Processing (ICPP)},
+      pages={282--292},
       year={2026},
-      eprint={2605.16058},
-      archivePrefix={arXiv},
-      primaryClass={cs.DC},
+      publisher={ACM},
       url={https://arxiv.org/abs/2605.16058},
 }
 ```
