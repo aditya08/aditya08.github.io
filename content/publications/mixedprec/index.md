@@ -16,9 +16,14 @@ editPost:
 
 ---
 
+To appear in *ACM Transactions on Mathematical Software (TOMS)*, 2027.
+
+[Announcement on the Lean 4 and Mean autoformalization]({{< relref "/thoughts/mixed-precision-casgd-lean" >}})
+
 ##### Download
 
 + [Paper](https://arxiv.org/abs/2606.18463)
++ [Code](https://github.com/REAS0n-lab/mixed-precision-casgd)
 
 ---
 

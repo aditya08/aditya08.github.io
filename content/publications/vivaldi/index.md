@@ -39,16 +39,14 @@ Our 1.5D algorithm consistently achieves the highest performance, enabling Kerne
 
 ##### Citation
 
-Julian Bellavita, Matthew Rubino, Nakul Iyer, Andrew Chang, Aditya Devarakonda, Flavio Vella and Giulia Guidi. 2026. "Communication-Avoiding Linear Algebraic Kernel K-Means on GPUs" *arXiv:2601.17136*. https://arxiv.org/abs/2601.17136 *(Accepted, IPDPS'26)*.
+Julian Bellavita, Matthew Rubino, Nakul Iyer, Andrew Chang, Aditya Devarakonda, Flavio Vella and Giulia Guidi. 2026. "Communication-Avoiding Linear Algebraic Kernel K-Means on GPUs" *Proceedings of the 40th IEEE International Parallel and Distributed Processing Symposium (IPDPS'26)*, 2026.
 
 ```latex
-@misc{bellavita2026communicationavoidinglinearalgebraickernel,
+@inproceedings{bellavita2026communicationavoidinglinearalgebraickernel,
       title={Communication-Avoiding Linear Algebraic Kernel K-Means on GPUs},
       author={Julian Bellavita and Matthew Rubino and Nakul Iyer and Andrew Chang and Aditya Devarakonda and Flavio Vella and Giulia Guidi},
+      booktitle={Proceedings of the 40th IEEE International Parallel and Distributed Processing Symposium (IPDPS)},
       year={2026},
-      eprint={2601.17136},
-      archivePrefix={arXiv},
-      primaryClass={cs.DC},
       url={https://arxiv.org/abs/2601.17136},
 }
 ```

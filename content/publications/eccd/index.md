@@ -35,15 +35,17 @@ We present a novel enhanced cyclic coordinate descent (ECCD) framework for solvi
 ---
 
 ##### Citation
-Yixiao Wang, Zishan Shao, Ting Jiang and Aditya Devarakonda, "Enhanced Cyclic Coordinate Descent Methods for Elastic Net Penalized Linear Models", *The Thirty-ninth Annual Conference on Neural Information Processing Systems (NeurIPS'25), 2025.*
+Yixiao Wang, Zishan Shao, Ting Jiang and Aditya Devarakonda, "Enhanced Cyclic Coordinate Descent Methods for Elastic Net Penalized Linear Models", *Advances in Neural Information Processing Systems 38 (NeurIPS'25), 2025.* https://doi.org/10.52202/085713-4580
 
 ```latex
 @inproceedings{
 wang2025enhanced,
 title={Enhanced Cyclic Coordinate Descent Methods for Elastic Net Penalized Linear Models},
 author={Yixiao Wang and Zishan Shao and Ting Jiang and Aditya Devarakonda},
-booktitle={The Thirty-ninth Annual Conference on Neural Information Processing Systems},
+booktitle={Advances in Neural Information Processing Systems},
+volume={38},
 year={2025},
+doi={10.52202/085713-4580},
 url={https://openreview.net/forum?id=duunKHvWKz}
 }
 ```

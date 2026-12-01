@@ -18,7 +18,8 @@ editPost:
 
 ##### Download
 
-+ [Paper](https://arxiv.org/abs/2506.22668)
++ [Paper](https://www.vldb.org/pvldb/vol19/p1731-azad.pdf)
++ [Preprint](https://arxiv.org/abs/2506.22668)
 
 ---
 
@@ -36,17 +37,18 @@ With the growing adoption of graph neural networks (GNNs), explaining their pred
 
 ##### Citation
 
-Selahattin Akkas, Aditya Devarakonda and Ariful Azad, "DistShap: Scalable GNN Explanations with Distributed Shapley Values", *arXiv:2506.22668*, 2025. https://arxiv.org/abs/2506.22668
+Selahattin Akkas, Aditya Devarakonda and Ariful Azad, "DistShap: Scalable GNN Explanations with Distributed Shapley Values", *Proceedings of the VLDB Endowment*, 19(8): 1731-1739, 2026. https://doi.org/10.14778/3811243.3811247
 
 ```latex
-@misc{akkas2025distshap,
+@article{akkas2026distshap,
       title={DistShap: Scalable GNN Explanations with Distributed Shapley Values},
       author={Selahattin Akkas and Aditya Devarakonda and Ariful Azad},
-      year={2025},
-      eprint={2506.22668},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2506.22668},
+      journal={Proceedings of the VLDB Endowment},
+      volume={19},
+      number={8},
+      pages={1731--1739},
+      year={2026},
+      doi={10.14778/3811243.3811247},
 }
 ```
 
